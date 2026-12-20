@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-downloader"
+version = "1.0.0"
+description = "A simple Linux command-line media downloader built on yt-dlp and FFmpeg"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "yt-dlp>=2024.1.0",
+    "rich>=13.0",
+    "questionary>=2.0",
+    "typer>=0.9",
+]
+
+[project.scripts]
+media-downloader = "main:main"
+
+[tool.setuptools]
+py-modules = [
+    "main",
+    "cli",
+    "downloader",
+    "audio",
+    "playlist",
+    "subtitles",
+    "metadata",
+    "dependencies",
+    "interface",
+]
