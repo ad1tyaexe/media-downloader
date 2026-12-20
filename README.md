@@ -1,7 +1,7 @@
 # media-downloader
 
 A simple command-line media downloader for Linux, built on [yt-dlp](https://github.com/yt-dlp/yt-dlp) and FFmpeg.
-Works interactively (menus) or with direct commands. Tested design target: Kali Linux, Ubuntu and Debian.
+Works interactively (menus) or with direct commands. Tested design target: Ubuntu and Debian.
 
 ## Features
 
